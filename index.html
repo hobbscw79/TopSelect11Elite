@@ -26,7 +26,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#F7D98A,#F2C14E);-webki
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .f{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0) 60%),var(--card);border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:20px;box-shadow:0 14px 28px -20px rgba(0,0,0,.85)}
 .f b{display:block;font:700 18px 'Space Grotesk',sans-serif;margin:8px 0 6px}.f p{margin:0;color:var(--mut);font-size:15px}.f i{font-style:normal;font-size:22px}
-.club{margin:44px 0;padding:24px;border-radius:20px;border:1px solid rgba(242,193,78,.55);background:rgba(242,193,78,.06);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.club{margin:0 0 18px;padding:24px;border-radius:20px;border:1px solid rgba(242,193,78,.55);background:rgba(242,193,78,.06);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .club h2{font:700 22px 'Space Grotesk',sans-serif;margin:0 0 4px}.club p{margin:0;color:var(--mut)}
 .pick{max-width:520px;padding:18px;border-radius:18px;border:1px solid rgba(242,193,78,.45);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0) 60%),var(--card);box-shadow:0 16px 30px -20px rgba(0,0,0,.9)}
 .pick label{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C9B07A;margin-bottom:10px}
@@ -74,6 +74,7 @@ function go(){if(!s.value){s.focus();return}try{localStorage.setItem('crClub',s.
 g.addEventListener('click',go);s.addEventListener('change',go)})()</script>
 </section>
 <div class="line"></div>
+<div class="club"><div><h2>Bring Court Report to your club</h2><p>Your own address, your colors and logo, every team set up for you. Take a 1-minute tour.</p></div><button class="btn gold" id="tourbtn" type="button">Take the tour ›</button></div>
 <div class="grid">
 <div class="f"><i>📅</i><b>Every team's season</b><p>Each team's tournaments appear on their own as soon as entries post, with dates, venues and directions.</p></div>
 <div class="f"><i>📍</i><b>First match, front and center</b><p>On game day the team page leads with the next match time and court, then live scores and pool standings.</p></div>
@@ -82,7 +83,6 @@ g.addEventListener('click',go);s.addEventListener('change',go)})()</script>
 <div class="f"><i>📈</i><b>Rankings</b><p>Region rankings for every team, updated with each official report.</p></div>
 <div class="f"><i>📱</i><b>An app for every family</b><p>Adds to the home screen like an app, in your club's colors and logo. Automatically shown in Spanish on Spanish-language phones.</p></div>
 </div>
-<div class="club"><div><h2>Bring Court Report to your club</h2><p>Your own address, your colors and logo, every team set up for you. Take a 1-minute tour.</p></div><button class="btn gold" id="tourbtn" type="button">Take the tour ›</button></div>
 
 <div class="tour" id="tour" hidden role="dialog" aria-modal="true" aria-labelledby="tourh"><div class="sheet">
 <div class="sh"><div class="dots" id="dots"></div><button class="x" id="tourx" type="button" aria-label="Close">×</button></div>
