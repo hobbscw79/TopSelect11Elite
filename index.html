@@ -107,7 +107,7 @@ g.addEventListener('click',go);s.addEventListener('change',go)})()</script>
 </form><p class="err" id="qerr"></p><p class="ok" id="qok" hidden>Your email app should open with your answers filled in. Just tap Send. Thank you!</p></div>
 <div class="nav2"><button class="btn ghost" id="tprev" type="button">‹ Back</button><button class="btn gold" id="tnext" type="button">Next ›</button></div>
 </div></div>
-<script>(function(){var T=document.getElementById('tour'),S=[].slice.call(T.querySelectorAll('.slide')),D=document.getElementById('dots'),P=document.getElementById('tprev'),N=document.getElementById('tnext'),i=0,EMAIL='hello@vbcourtreport.com';
+<script>(function(){var T=document.getElementById('tour'),S=[].slice.call(T.querySelectorAll('.slide')),D=document.getElementById('dots'),P=document.getElementById('tprev'),N=document.getElementById('tnext'),i=0,EMAIL='info@vbcourtreport.com';
 S.forEach(function(){D.appendChild(document.createElement('i'))});
 function ev(n){var g=window.goatcounter;if(g&&g.count)g.count({path:'event/'+n,title:'Court Report landing',event:true})}
 function show(k){i=k;S.forEach(function(s,j){s.hidden=j!==k});[].forEach.call(D.children,function(d,j){d.className=j===k?'on':''});P.style.visibility=k?'visible':'hidden';N.textContent=k===S.length-1?'Send ›':k===S.length-2?'Get started ›':'Next ›';T.querySelector('.sheet').scrollTop=0}
