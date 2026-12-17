@@ -5,7 +5,8 @@
 <meta property="og:title" content="Court Report"><meta property="og:description" content="Schedules, courts and live results for every team in your club.">
 <meta name="theme-color" content="#0E1A2B">
 <script>/* home-screen apps saved before the move open the club site */
-if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)location.replace('https://topselect.vbcourtreport.com/');</script>
+(function(){if(/[?&]home\b/.test(location.search))return;var go='https://topselect.vbcourtreport.com/',k=0;try{var c=localStorage.getItem('crClub');if(c&&/^https:\/\/[a-z0-9-]+\.vbcourtreport\.com\//.test(c))go=c;k=c||localStorage.getItem('myTeams')||localStorage.getItem('myTeam')||localStorage.getItem('tsFirstSeen')||localStorage.getItem('alertTeams')}catch(e){}
+if(k||matchMedia('(display-mode: standalone)').matches||navigator.standalone)location.replace(go)})();</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0E1A2B;--card:#16263D;--ink:#F3F0E8;--mut:#AEBCCE;--gold:#F2C14E}
@@ -56,10 +57,12 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#F7D98A,#F2C14E);-webki
 .fq{display:grid;gap:12px;margin-top:14px}.fq label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:#C9B07A;margin-bottom:5px}.fq label em{font-style:normal;color:var(--mut);font-weight:500;letter-spacing:0}
 .fq input,.fq select{width:100%;min-height:48px;padding:0 12px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.25);color:var(--ink);font:500 16px Inter,system-ui,sans-serif}
 .fq input:focus,.fq select:focus{outline:2px solid var(--gold);outline-offset:1px}.err{color:#FF8A80;font-size:13px;min-height:18px;margin:6px 0 0}.ok{color:var(--mut);font-size:14px}
+.moved{display:block;margin:0 0 8px;padding:12px 14px;border-radius:14px;border:1px solid rgba(242,193,78,.55);background:rgba(242,193,78,.08);color:var(--ink);text-decoration:none;font-size:15px}.moved b{color:var(--gold);white-space:nowrap}
 footer{padding:30px 0 50px;color:#8C9BB0;font-size:13px}
 </style></head><body>
 <div class="w">
 <nav><div class="mark">Court <span>Report</span></div></nav>
+<a class="moved" href="https://topselect.vbcourtreport.com/">Top Select families: your Court Report has a new home. <b>Open it ›</b></a>
 <section class="hero">
 <p class="eb">For youth volleyball clubs</p>
 <h1>Every team.<br>Every court.<br><em>One link.</em></h1>
