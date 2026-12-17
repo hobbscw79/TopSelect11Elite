@@ -32,6 +32,30 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#F7D98A,#F2C14E);-webki
 .pick label{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C9B07A;margin-bottom:10px}
 .pick .row{display:flex;gap:10px}.pick select{flex:1;min-width:0;min-height:52px;padding:0 14px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.25);color:var(--ink);font:600 16px Inter,system-ui,sans-serif}
 .pick select:focus{outline:2px solid var(--gold);outline-offset:2px}.pick .btn{border:0;cursor:pointer}
+
+.club .btn{border:0;cursor:pointer}
+.tour{position:fixed;inset:0;z-index:100;background:rgba(5,10,18,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:flex-end;justify-content:center}
+.tour[hidden]{display:none}
+.sheet{width:100%;max-width:520px;max-height:94vh;overflow:auto;background:linear-gradient(180deg,#182B4B,#0E1A2B 60%);border:1px solid rgba(242,193,78,.35);border-bottom:0;border-radius:24px 24px 0 0;padding:18px 20px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px -20px rgba(0,0,0,.9)}
+@media(min-width:600px){.tour{align-items:center}.sheet{border-radius:24px;border-bottom:1px solid rgba(242,193,78,.35)}}
+.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dots{display:flex;gap:6px}.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18)}.dots i.on{background:var(--gold);width:20px;border-radius:99px}
+.x{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.slide h3{color:var(--ink);font:700 24px/1.15 'Space Grotesk',sans-serif;margin:14px 0 6px;letter-spacing:-.02em}.slide p.d{margin:0;color:var(--mut);font-size:15px}
+.phone{margin:6px auto 0;width:250px;border-radius:30px;padding:10px;background:#05080E;border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 40px -20px rgba(0,0,0,.9)}
+.scr{border-radius:22px;overflow:hidden;background:#0E1A2B;min-height:300px;font-size:11px;line-height:1.35}
+.mh{background:linear-gradient(180deg,#1A2F52,#12213A);padding:14px 12px 12px;border-bottom:2px solid var(--gold)}.mh small{display:block;color:var(--gold);font-weight:700;letter-spacing:.14em;font-size:8px;text-transform:uppercase}.mh b{display:block;font:700 17px/1.1 'Space Grotesk',sans-serif;margin-top:3px}
+.mb{padding:10px 12px}.ml{font-size:8px;letter-spacing:.16em;color:#C9B07A;font-weight:700;text-transform:uppercase;margin:6px 0 6px}
+.mc{background:#16263D;border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:9px 10px;margin-bottom:7px}.mc b{display:block;font-size:12px}.mc span{color:var(--mut);font-size:10px}
+.mgold{background:linear-gradient(135deg,#F8D77E,#EDB93F);color:#0E1A2B;border-radius:14px;padding:10px}.mgold .k{font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}.mgold .v{font:700 26px/1 'Space Grotesk',sans-serif;margin:2px 0 4px}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.mt{width:100%;border-collapse:collapse;font-size:10px}.mt td{padding:5px 3px;border-top:1px solid #253B5C}.mt td:last-child{text-align:right;color:var(--mut)}.mt tr.us td{color:var(--gold);font-weight:700}
+.wp{color:#0E1A2B;background:#5FD38D;border-radius:99px;padding:1px 6px;font-weight:700;font-size:9px;float:right}
+.lock{background:linear-gradient(160deg,#2A3B58,#0B1220);min-height:300px;padding:40px 10px 10px;text-align:center}.lock .tm{font:600 44px/1 Inter,sans-serif;color:#fff}.lock .dt{color:#C8D2E0;font-size:11px;margin-bottom:22px}
+.nt{background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:14px;padding:9px 10px;text-align:left;color:#fff;margin-bottom:6px}.nt b{font-size:11px}.nt span{display:block;font-size:10px;color:#E6ECF4}
+.sw3{display:flex;gap:8px;justify-content:center;margin-top:14px}.sw3 div{width:70px;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}.sw3 i{display:block;height:46px}.sw3 i+i{height:12px}
+.nav2{display:flex;gap:10px;margin-top:18px}.nav2 .btn{flex:1;justify-content:center;border:0;cursor:pointer}
+.fq{display:grid;gap:12px;margin-top:14px}.fq label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:#C9B07A;margin-bottom:5px}.fq label em{font-style:normal;color:var(--mut);font-weight:500;letter-spacing:0}
+.fq input,.fq select{width:100%;min-height:48px;padding:0 12px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.25);color:var(--ink);font:500 16px Inter,system-ui,sans-serif}
+.fq input:focus,.fq select:focus{outline:2px solid var(--gold);outline-offset:1px}.err{color:#FF8A80;font-size:13px;min-height:18px;margin:6px 0 0}.ok{color:var(--mut);font-size:14px}
 footer{padding:30px 0 50px;color:#8C9BB0;font-size:13px}
 </style></head><body>
 <div class="w">
@@ -58,7 +82,44 @@ g.addEventListener('click',go);s.addEventListener('change',go)})()</script>
 <div class="f"><i>📈</i><b>Rankings</b><p>Region rankings for every team, updated with each official report.</p></div>
 <div class="f"><i>📱</i><b>An app for every family</b><p>Adds to the home screen like an app, in your club's colors and logo. Automatically shown in Spanish on Spanish-language phones.</p></div>
 </div>
-<div class="club"><div><h2>Bring Court Report to your club</h2><p>Your own address, your colors and logo, every team set up for you.</p></div><span class="btn ghost">Coming soon</span></div>
+<div class="club"><div><h2>Bring Court Report to your club</h2><p>Your own address, your colors and logo, every team set up for you. Take a 1-minute tour.</p></div><button class="btn gold" id="tourbtn" type="button">Take the tour ›</button></div>
+
+<div class="tour" id="tour" hidden role="dialog" aria-modal="true" aria-labelledby="tourh"><div class="sheet">
+<div class="sh"><div class="dots" id="dots"></div><button class="x" id="tourx" type="button" aria-label="Close">×</button></div>
+<div class="slide" data-s="0"><div class="phone"><div class="scr"><div class="mh"><small>2026–27 season</small><b>Your Club<br>Court Report</b></div><div class="mb"><div class="ml">My team</div><div class="mgold"><b style="font-size:13px">14 Black</b><div style="font-size:10px">Next: Winter Classic · Jan 9–10</div></div><div class="ml" style="margin-top:10px">Teams</div><div class="mgrid"><div class="mc"><b>13 Black</b><span>Next: Jan 16</span></div><div class="mc"><b>13 White</b><span>Next: Jan 9</span></div><div class="mc"><b>14 Black</b><span>Next: Jan 9</span></div><div class="mc"><b>15 Black</b><span>Next: Jan 23</span></div></div></div></div></div>
+<h3 id="tourh">One link for every family</h3><p class="d">Every team in your club, every tournament, all season. It fills itself in from the tournament entry lists, so nobody types schedules in.</p></div>
+<div class="slide" data-s="1" hidden><div class="phone"><div class="scr"><div class="mh"><small>Winter Classic · 14 Open</small><b>14 Black</b></div><div class="mb"><div class="mgold"><div class="k">Next match</div><div class="mgrid" style="color:#0E1A2B"><div><div class="v">8:00</div><div style="font-size:9px">Sat AM</div></div><div><div class="v">Ct 12</div><div style="font-size:9px">Hall B</div></div></div><div style="font-size:11px;font-weight:700">vs Coastal 14 Red</div></div><div class="ml" style="margin-top:10px">Our matches</div><div class="mc"><span class="wp">W</span><b>vs Bayside 14 Gold</b><span>25-18, 25-21</span></div><div class="mc"><b>vs Coastal 14 Red</b><span>8:00 am · Ct 12</span></div></div></div></div>
+<h3>Game day, front and center</h3><p class="d">Open the app and the next match time, court and opponent are right at the top, with directions to the building.</p></div>
+<div class="slide" data-s="2" hidden><div class="phone"><div class="scr"><div class="mh"><small>Pool play · round 1</small><b>Pool 3</b></div><div class="mb"><table class="mt"><tr><td>1</td><td>Your Club 14 Black</td><td>3-0</td></tr><tr><td>2</td><td>Coastal 14 Red</td><td>2-1</td></tr><tr><td>3</td><td>Bayside 14 Gold</td><td>1-2</td></tr><tr><td>4</td><td>Harbor 14</td><td>0-3</td></tr></table><div class="ml" style="margin-top:12px">Gold bracket</div><div class="mc"><span class="wp">W</span><b>Semifinal · Ct 4</b><span>25-22, 23-25, 15-12</span></div><div class="mc"><b>Final · Ct 1</b><span>3:30 pm</span></div></div></div></div>
+<h3>Live results and brackets</h3><p class="d">Pool standings with point ratios, every score as it posts, and the full bracket, built for a phone.</p></div>
+<div class="slide" data-s="3" hidden><div class="phone"><div class="scr lock"><div class="tm">7:42</div><div class="dt">Saturday, January 9</div><div class="nt"><b>Your Club Court Report</b><span>Court change: 14 Black now plays at 8:00 on Court 7</span></div><div class="nt"><b>Your Club Court Report</b><span>Schedule posted for the Winter Classic</span></div></div></div>
+<h3>Alerts that matter</h3><p class="d">Families switch on alerts for their team: schedule posted, tickets on sale, court changes. In English or Spanish, set by the phone.</p></div>
+<div class="slide" data-s="4" hidden><div class="sw3"><div><i style="background:#0E1A2B"></i><i style="background:#F2C14E"></i></div><div><i style="background:#0B0C0F"></i><i style="background:#4C8DF6"></i></div><div><i style="background:#2B0F14"></i><i style="background:#E04A5A"></i></div></div>
+<h3>Your colors, your logo, your address</h3><p class="d">Your club gets its own site, like <b>yourclub.vbcourtreport.com</b>, in your colors with your logo on every page and on the home-screen icon. Rankings, ticket links and a weekly view of who's playing are included.</p></div>
+<div class="slide" data-s="5" hidden><h3>Tell us about your club</h3><p class="d">A few quick questions and we'll be in touch.</p>
+<form class="fq" id="fq" novalidate>
+<div><label for="q-club">Club name</label><input id="q-club" autocomplete="organization" required></div>
+<div><label for="q-role">Your role <em>(optional)</em></label><select id="q-role"><option value="">Choose…</option><option>Club director or owner</option><option>Coach</option><option>Parent</option><option>Other</option></select></div>
+<div><label for="q-teams">Number of teams <em>(optional)</em></label><select id="q-teams"><option value="">Choose…</option><option>1–5</option><option>6–15</option><option>16–30</option><option>More than 30</option><option>Not sure</option></select></div>
+<div><label for="q-name">Your name <em>(optional)</em></label><input id="q-name" autocomplete="name"></div>
+<div><label for="q-email">Email <em>(optional)</em></label><input id="q-email" type="email" autocomplete="email" inputmode="email"></div>
+<div><label for="q-phone">Phone <em>(optional)</em></label><input id="q-phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+</form><p class="err" id="qerr"></p><p class="ok" id="qok" hidden>Your email app should open with your answers filled in. Just tap Send. Thank you!</p></div>
+<div class="nav2"><button class="btn ghost" id="tprev" type="button">‹ Back</button><button class="btn gold" id="tnext" type="button">Next ›</button></div>
+</div></div>
+<script>(function(){var T=document.getElementById('tour'),S=[].slice.call(T.querySelectorAll('.slide')),D=document.getElementById('dots'),P=document.getElementById('tprev'),N=document.getElementById('tnext'),i=0,EMAIL='hello@vbcourtreport.com';
+S.forEach(function(){D.appendChild(document.createElement('i'))});
+function ev(n){var g=window.goatcounter;if(g&&g.count)g.count({path:'event/'+n,title:'Court Report landing',event:true})}
+function show(k){i=k;S.forEach(function(s,j){s.hidden=j!==k});[].forEach.call(D.children,function(d,j){d.className=j===k?'on':''});P.style.visibility=k?'visible':'hidden';N.textContent=k===S.length-1?'Send ›':k===S.length-2?'Get started ›':'Next ›';T.querySelector('.sheet').scrollTop=0}
+function open(){T.hidden=false;document.body.style.overflow='hidden';show(0);ev('tour-start')}
+function close(){T.hidden=true;document.body.style.overflow=''}
+function v(id){return document.getElementById(id).value.trim()}
+function send(){var e=document.getElementById('qerr');if(!v('q-club')){e.textContent='Please enter your club name.';document.getElementById('q-club').focus();return}e.textContent='';
+var body='Club: '+v('q-club')+'\nRole: '+(v('q-role')||'-')+'\nTeams: '+(v('q-teams')||'-')+'\nName: '+(v('q-name')||'-')+'\nEmail: '+(v('q-email')||'-')+'\nPhone: '+(v('q-phone')||'-')+'\n';
+ev('tour-send');document.getElementById('qok').hidden=false;location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Court Report for '+v('q-club'))+'&body='+encodeURIComponent(body)}
+document.getElementById('tourbtn').addEventListener('click',open);document.getElementById('tourx').addEventListener('click',close);
+T.addEventListener('click',function(e){if(e.target===T)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&!T.hidden)close()});
+P.addEventListener('click',function(){if(i>0)show(i-1)});N.addEventListener('click',function(){if(i<S.length-1)show(i+1);else send()})})()</script>
 <footer>Court Report is an independent, parent-built guide and is not affiliated with tournament operators or USA Volleyball.</footer>
 </div>
 <script data-goatcounter="https://topselectcourtreport.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
